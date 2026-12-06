@@ -1,2 +1,3 @@
 https://fluxer.name/cyber has everything
-<iframe src="https://en.pronouns.page/card/@CyberTheToaster?embed=true" style="border:0; width:100%; height:400px;" loading="lazy" referrerpolicy="no-referrer"><a href="https://en.pronouns.page/@CyberTheToaster" target="_blank" rel="noopener">@CyberTheToaster</a></iframe>
+Also, here is my pronouns.page (in light mode because people who aren't signed are probably going to see this. Also, if you unironically have a problem with light mode, I don't think you should be here.
+![pronouns.page](https://cdn.pronouns.page/card/en/CyberTheToaster-01M94RWGRP03S767DGWJYAVZ3N.png)
